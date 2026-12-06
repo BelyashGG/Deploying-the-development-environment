@@ -6,7 +6,7 @@
 **Дата выполнения:** 06.12.2026
 
 ## 1. Установка WSL и создание пользователя
-
+![Установка WSL](https://github.com/BelyashGG/Deploying-the-development-environment/blob/main/images/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-06%20185101.png?raw=true)
 Для установки подсистемы WSL и дистрибутива Ubuntu 24.04 была выполнена команда в PowerShell от имени администратора:
 `wsl --install -d Ubuntu-24.04`
 
